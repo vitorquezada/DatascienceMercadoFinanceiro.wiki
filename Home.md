@@ -1,10 +1,10 @@
-1. [Aprendizado Supervisionado](Aprendizado-Supervisionado)
+1. [Aprendizado Supervisionado](aprendizado-supervisionado/Aprendizado-Supervisionado)
     1. [K-Nearest Neighbors e Linear Models]()
     2. [Naive Bayes Classifiers]()
     3. [Decision Treese Ensembles of Decisions Trees]()
     4. [Support Vector Machines]()
     5. [Neural Networks]()
-2. Aprendizado NÃO Supervisionado
+2. [Aprendizado NÃO Supervisionado]()
     1. [PCA e AutoEncoder (Redução de Dimensionalidade)]()
     2. [K-MeansClustering]()
     3. [AgglomerativeClustering]()
