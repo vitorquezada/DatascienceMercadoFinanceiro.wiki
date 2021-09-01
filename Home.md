@@ -9,6 +9,6 @@
     2. [K-MeansClustering]()
     3. [AgglomerativeClustering]()
     4. [DBSCAN]()
-    5. [DeepLearning]()
+    5. [Deep Learning]()
         1. [Redes Neurais Profundas]()
         2. [Processamento de Linguagem Natural]()
