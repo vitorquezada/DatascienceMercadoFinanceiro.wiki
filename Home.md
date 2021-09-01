@@ -1,4 +1,4 @@
-1. Aprendizado Supervisionado
+1. [Aprendizado Supervisionado](Aprendizado-Supervisionado)
     1. [K-Nearest Neighbors e Linear Models]()
     2. [Naive Bayes Classifiers]()
     3. [Decision Treese Ensembles of Decisions Trees]()
