@@ -4,6 +4,7 @@
     3. [Decision Treese Ensembles of Decisions Trees](Decision-Treese-Ensembles-of-Decisions-Trees)
     4. [Support Vector Machines](Support-Vector-Machines)
     5. [Neural Networks](Neural-Networks)
+    6. [Random Forest](Random-Forest)
 2. [Aprendizado NÃO Supervisionado](Aprendizado-NÃO-Supervisionado)
     1. [PCA e AutoEncoder (Redução de Dimensionalidade)](PCA-e-AutoEncoder-Redução-de-Dimensionalidade)
     2. [K-Means Clustering](K-Means-Clustering)
